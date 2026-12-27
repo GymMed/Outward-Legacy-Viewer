@@ -1,0 +1,10 @@
+{
+	"name": "Legacy_Viewer",
+	"version_number": "1.0.0",
+	"website_url": "https://github.com/GymMed/Outward-Legacy-Viewer",
+	"description": "Shows legacy item stats directly in the item details panel.",
+	"dependencies": [
+		"GymMed-Inventory_Scroll_Fix-1.0.0",
+		"BepInEx-BepInExPack_Outward-5.4.19"
+	]
+}
